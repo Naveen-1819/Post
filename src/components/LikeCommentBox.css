@@ -1,0 +1,102 @@
+/* Wrapper to center content on large screens */
+.like-comment-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Main box */
+.like-comment-box {
+  width: 100%;
+  max-width: 520px; /* works for lg & xl */
+  padding: 12px 14px;
+  box-sizing: border-box;
+}
+
+/* Actions */
+.actions {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Likes */
+.likes-count {
+  font-weight: 600;
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* Comments */
+.comments {
+  margin-bottom: 8px;
+}
+
+.comment {
+  font-size: 14px;
+  margin: 3px 0;
+  line-height: 1.4;
+}
+
+/* Comment form */
+.comment-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.comment-form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px 6px;
+  font-size: 14px;
+}
+
+.comment-form button {
+  border: none;
+  background: none;
+  color: #0095f6;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* ============================= */
+/* RESPONSIVE BREAKPOINTS */
+/* ============================= */
+
+/* Small devices */
+@media (max-width: 480px) {
+  .like-comment-box {
+    padding: 10px;
+  }
+
+  .comment {
+    font-size: 13px;
+  }
+}
+
+/* Medium devices */
+@media (min-width: 768px) {
+  .like-comment-box {
+    max-width: 600px;
+  }
+}
+
+/* Large devices */
+@media (min-width: 1024px) {
+  .like-comment-box {
+    max-width: 680px;
+  }
+
+  .comment {
+    font-size: 15px;
+  }
+}
+
+/* Extra large devices */
+@media (min-width: 1280px) {
+  .like-comment-box {
+    max-width: 720px;
+  }
+}
